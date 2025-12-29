@@ -1,0 +1,8 @@
+target/
+*.log
+*.class
+*.iml
+.idea/
+.DS_Store
+*.json
+.vscode/
